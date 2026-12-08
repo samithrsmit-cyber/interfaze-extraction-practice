@@ -1,0 +1,207 @@
+{
+  "summary": {
+    "cases": 12,
+    "valid_json": 0,
+    "schema_valid": 0,
+    "field_hits": 0,
+    "fields": 26,
+    "exact": 0,
+    "median_seconds": 3.163
+  },
+  "cases": [
+    {
+      "id": "heldout-0",
+      "expected": {
+        "vendor": "Aster Supply",
+        "total": 629.61,
+        "quantity": 17
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"],\n      \"type\": \"number\"\n    },\n   ",
+      "prompt_tokens": 222,
+      "generated_tokens": 48,
+      "seconds": 3.415,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 3,
+      "exact": 0
+    },
+    {
+      "id": "heldout-1",
+      "expected": {
+        "vendor": "Aster Supply",
+        "total": 357.51
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"]\n    },\n    \"total\": {\n      \"type",
+      "prompt_tokens": 198,
+      "generated_tokens": 48,
+      "seconds": 3.169,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-2",
+      "expected": {
+        "total": 319.6,
+        "quantity": 16
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"total\": {\n      \"type\": \"number\",\n      \"required\": [\"total\"],\n      \"additionalProperties\": false\n    },\n    \"quantity\":",
+      "prompt_tokens": 207,
+      "generated_tokens": 48,
+      "seconds": 3.179,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-3",
+      "expected": {
+        "vendor": "Orchid Office",
+        "quantity": 2
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"],\n      \"additionalProperties\": false\n    },\n    \"",
+      "prompt_tokens": 212,
+      "generated_tokens": 48,
+      "seconds": 3.194,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-4",
+      "expected": {
+        "vendor": "Silver Birch Tools",
+        "quantity": 20
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"]\n    },\n    \"quantity\": {\n      \"type",
+      "prompt_tokens": 201,
+      "generated_tokens": 48,
+      "seconds": 3.152,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-5",
+      "expected": {
+        "total": 348.61,
+        "quantity": 4
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"total\": {\n      \"type\": \"number\",\n      \"required\": [\"total\"],\n      \"additionalProperties\": false\n    },\n    \"quantity\":",
+      "prompt_tokens": 205,
+      "generated_tokens": 48,
+      "seconds": 3.121,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-6",
+      "expected": {
+        "total": 217.95,
+        "quantity": 4
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"total\": {\n      \"type\": \"number\",\n      \"required\": [\"total\", \"quantity\"]\n    },\n    \"quantity\": {\n      \"",
+      "prompt_tokens": 210,
+      "generated_tokens": 48,
+      "seconds": 3.349,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-7",
+      "expected": {
+        "vendor": "Orchid Office",
+        "quantity": 21
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"]\n    },\n    \"quantity\": {\n      \"type",
+      "prompt_tokens": 200,
+      "generated_tokens": 48,
+      "seconds": 3.078,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-8",
+      "expected": {
+        "vendor": "Aster Supply",
+        "total": 454.82
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"]\n    },\n    \"total\": {\n      \"type",
+      "prompt_tokens": 206,
+      "generated_tokens": 48,
+      "seconds": 3.061,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-9",
+      "expected": {
+        "vendor": "Cloudline Parts",
+        "total": 156.21
+      },
+      "prediction": "JSON Schema:\n\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"]\n    },\n    \"total\": {\n      \"",
+      "prompt_tokens": 213,
+      "generated_tokens": 48,
+      "seconds": 3.148,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-10",
+      "expected": {
+        "total": 625.2,
+        "quantity": 5
+      },
+      "prediction": "JSON Schema:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"total\": {\n      \"type\": \"number\",\n      \"required\": [\"total\", \"quantity\"]\n    },\n    \"quantity\": {\n      \"",
+      "prompt_tokens": 198,
+      "generated_tokens": 48,
+      "seconds": 3.169,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 2,
+      "exact": 0
+    },
+    {
+      "id": "heldout-11",
+      "expected": {
+        "vendor": "Maple Components",
+        "total": 524.13,
+        "quantity": 10
+      },
+      "prediction": "JSON:\n{\n  \"type\": \"object\",\n  \"properties\": {\n    \"vendor\": {\n      \"type\": \"string\",\n      \"required\": [\"vendor\"],\n      \"type\": \"number\",\n      \"additionalProperties",
+      "prompt_tokens": 220,
+      "generated_tokens": 48,
+      "seconds": 3.156,
+      "valid_json": 0,
+      "schema_valid": 0,
+      "field_hits": 0,
+      "fields": 3,
+      "exact": 0
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "original": {
+    "round1": {
+      "summary": {
+        "cases": 12,
+        "valid_json": 12,
+        "schema_valid": 12,
+        "field_hits": 15,
+        "fields": 26,
+        "exact": 5,
+        "median_seconds": 1.303
+      },
+      "per_field": {
+        "quantity": [
+          5,
+          9
+        ],
+        "total": [
+          5,
+          9
+        ],
+        "vendor": [
+          5,
+          8
+        ]
+      },
+      "exact_by_id": {
+        "heldout-0": 1,
+        "heldout-1": 1,
+        "heldout-2": 1,
+        "heldout-3": 0,
+        "heldout-4": 1,
+        "heldout-5": 0,
+        "heldout-6": 1,
+        "heldout-7": 0,
+        "heldout-8": 0,
+        "heldout-9": 0,
+        "heldout-10": 0,
+        "heldout-11": 0
+      }
+    },
+    "round2": {
+      "summary": {
+        "cases": 12,
+        "valid_json": 12,
+        "schema_valid": 12,
+        "field_hits": 23,
+        "fields": 26,
+        "exact": 9,
+        "median_seconds": 1.357
+      },
+      "per_field": {
+        "quantity": [
+          9,
+          9
+        ],
+        "total": [
+          8,
+          9
+        ],
+        "vendor": [
+          6,
+          8
+        ]
+      },
+      "exact_by_id": {
+        "heldout-0": 0,
+        "heldout-1": 0,
+        "heldout-2": 1,
+        "heldout-3": 1,
+        "heldout-4": 1,
+        "heldout-5": 1,
+        "heldout-6": 1,
+        "heldout-7": 1,
+        "heldout-8": 1,
+        "heldout-9": 1,
+        "heldout-10": 1,
+        "heldout-11": 0
+      }
+    },
+    "fixed_cases": [
+      "heldout-3",
+      "heldout-5",
+      "heldout-7",
+      "heldout-8",
+      "heldout-9",
+      "heldout-10"
+    ],
+    "regressed_cases": [
+      "heldout-0",
+      "heldout-1"
+    ]
+  },
+  "fresh": {
+    "round1": {
+      "summary": {
+        "cases": 24,
+        "valid_json": 24,
+        "schema_valid": 23,
+        "field_hits": 30,
+        "fields": 54,
+        "exact": 6,
+        "median_seconds": 1.415
+      },
+      "per_field": {
+        "quantity": [
+          8,
+          16
+        ],
+        "total": [
+          10,
+          20
+        ],
+        "vendor": [
+          12,
+          18
+        ]
+      },
+      "exact_by_id": {
+        "heldout-0": 0,
+        "heldout-1": 1,
+        "heldout-2": 1,
+        "heldout-3": 0,
+        "heldout-4": 0,
+        "heldout-5": 0,
+        "heldout-6": 1,
+        "heldout-7": 0,
+        "heldout-8": 0,
+        "heldout-9": 1,
+        "heldout-10": 0,
+        "heldout-11": 0,
+        "heldout-12": 1,
+        "heldout-13": 0,
+        "heldout-14": 0,
+        "heldout-15": 0,
+        "heldout-16": 0,
+        "heldout-17": 1,
+        "heldout-18": 0,
+        "heldout-19": 0,
+        "heldout-20": 0,
+        "heldout-21": 0,
+        "heldout-22": 0,
+        "heldout-23": 0
+      }
+    },
+    "round2": {
+      "summary": {
+        "cases": 24,
+        "valid_json": 24,
+        "schema_valid": 24,
+        "field_hits": 52,
+        "fields": 54,
+        "exact": 23,
+        "median_seconds": 1.534
+      },
+      "per_field": {
+        "quantity": [
+          16,
+          16
+        ],
+        "total": [
+          19,
+          20
+        ],
+        "vendor": [
+          17,
+          18
+        ]
+      },
+      "exact_by_id": {
+        "heldout-0": 1,
+        "heldout-1": 1,
+        "heldout-2": 1,
+        "heldout-3": 1,
+        "heldout-4": 1,
+        "heldout-5": 1,
+        "heldout-6": 1,
+        "heldout-7": 1,
+        "heldout-8": 0,
+        "heldout-9": 1,
+        "heldout-10": 1,
+        "heldout-11": 1,
+        "heldout-12": 1,
+        "heldout-13": 1,
+        "heldout-14": 1,
+        "heldout-15": 1,
+        "heldout-16": 1,
+        "heldout-17": 1,
+        "heldout-18": 1,
+        "heldout-19": 1,
+        "heldout-20": 1,
+        "heldout-21": 1,
+        "heldout-22": 1,
+        "heldout-23": 1
+      }
+    },
+    "fixed_cases": [
+      "heldout-0",
+      "heldout-3",
+      "heldout-4",
+      "heldout-5",
+      "heldout-7",
+      "heldout-10",
+      "heldout-11",
+      "heldout-13",
+      "heldout-14",
+      "heldout-15",
+      "heldout-16",
+      "heldout-18",
+      "heldout-19",
+      "heldout-20",
+      "heldout-21",
+      "heldout-22",
+      "heldout-23"
+    ],
+    "regressed_cases": []
+  }
+}
