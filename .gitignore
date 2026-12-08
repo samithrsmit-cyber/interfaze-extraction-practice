@@ -1,0 +1,9 @@
+.venv/
+.hf-cache/
+__pycache__/
+.env*
+*.safetensors
+*.zip
+*.log
+results/
+results-round2/
